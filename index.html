@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Bekhet — Senior .NET Developer &amp; DBA</title>
+<meta name="description" content="Mohamed Bekhet — Tech Lead, Senior .NET Developer, Database Administrator and Implementer with 10+ years building government portals and enterprise systems in Egypt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#0a2540;--sea2:#0f3157;--sky:#8fd3ff;--pink:#ff5c8a;--ink:#14161c;--mute:#5a6170;--bg:#ffffff;--card:#f3f6fa;--line:#e2e7ee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Readex Pro","Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+html[data-lang=en] body{font-family:"Hanken Grotesk","Readex Pro",system-ui,sans-serif}
+html[data-lang=ar] [lang=en],html[data-lang=en] [lang=ar]{display:none}
+img{max-width:100%;display:block}
+a{color:#1f5fbf}
+h1,h2,h3{line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,44px);font-weight:700;margin-bottom:12px}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 12px}
+.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mute);max-width:64ch;margin-bottom:32px;font-size:17px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+
+nav{position:sticky;top:0;z-index:5;background:var(--sea);color:#fff}
+nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:700;font-size:17px;margin-inline-end:auto}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:#dbe7f5;text-decoration:none;white-space:nowrap;font-size:15px}
+nav .links a:hover{color:var(--sky)}
+#lang{min-height:44px;padding:0 18px;border-radius:22px;border:2px solid var(--sky);background:transparent;color:#fff;font:600 15px "Readex Pro",sans-serif;cursor:pointer}
+#lang:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+
+.hero{background:var(--sea);color:#fff;padding-top:clamp(40px,6vw,80px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-weight:300;line-height:1.05;margin-bottom:16px}
+.hero h1 strong{font-weight:700;display:block}
+.hero .role{font-size:clamp(17px,1.8vw,21px);color:var(--sky);font-weight:600;margin-bottom:16px}
+.hero p{color:#c9d6e6;max-width:54ch;font-size:17px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.cta a{min-height:46px;display:inline-flex;align-items:center;padding:0 22px;border-radius:24px;font-weight:600;text-decoration:none}
+.cta .p{background:var(--pink);color:#fff}.cta .s{border:2px solid var(--sky);color:#fff}
+
+.stats{background:var(--sea2);color:#fff;padding-block:clamp(28px,4vw,48px);padding-inline:max(5vw,16px)}
+.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stats b{display:block;direction:ltr;unicode-bidi:isolate;text-align:left;font:700 clamp(36px,4.8vw,56px)/1 "Hanken Grotesk",sans-serif;color:var(--sky)}
+.stats span{font-size:15px;color:#c9d6e6}
+html[dir=rtl] .stats b{text-align:right}
+
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font:600 13px "Hanken Grotesk",sans-serif;padding:4px 11px;border-radius:14px;background:var(--card);color:var(--sea);direction:ltr}
+.url{font-size:15px;direction:ltr;display:inline-block;margin-top:12px}
+
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.more article{background:var(--card);border-radius:16px;padding:22px}
+.more p{color:var(--mute);margin:10px 0 0}
+
+.side{background:var(--sea);color:#fff}
+.side .lead{color:#c9d6e6}
+.side .more article{background:var(--sea2)}
+.side .more p{color:#c9d6e6}
+.flow{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;font:13px "Hanken Grotesk",sans-serif;direction:ltr}
+.flow span{background:rgba(143,211,255,.14);color:var(--sky);padding:3px 10px;border-radius:12px}
+
+.time .r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}
+.time .d{font:700 17px "Hanken Grotesk",sans-serif;color:var(--pink);direction:ltr;text-align:start}
+.time .co{color:var(--mute);font-size:15px}
+.time ul{margin:8px 0 0;padding-inline-start:20px;color:var(--mute)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:26px}
+.skills h3{font-size:17px;margin-bottom:6px}
+
+.contact{background:var(--pink);color:#fff}
+.contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact .ch p{font-size:17px;opacity:.95;margin:10px 0 0}
+.contact .cl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.contact .cl li{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px 18px}
+.contact .ci{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--pink);display:grid;place-items:center}
+.contact .ci svg{width:22px;height:22px}
+.contact .cl div{min-width:0}
+.contact .big{font:700 clamp(17px,2vw,22px) "Hanken Grotesk","Readex Pro",sans-serif;direction:ltr;unicode-bidi:isolate;display:block;color:#fff;overflow-wrap:anywhere;text-decoration:none}
+html[dir=rtl] .contact .big{text-align:right}
+.contact .big.loc{direction:inherit;font-family:inherit}
+.contact a.big:hover{text-decoration:underline}
+.contact small{display:block;font-size:13px;margin:0 0 2px;opacity:.85}
+@media (max-width:760px){.contact .in{grid-template-columns:1fr}.contact .cl li{padding:12px 14px;gap:12px}.contact .big{font-size:15.5px;overflow-wrap:normal}}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
+
+.wall{background:#fff;border-radius:20px;padding:clamp(22px,3vw,36px);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.wall h2{font-size:15px;font-weight:600;color:var(--mute);margin-bottom:18px;text-align:center}
+.wall .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wall .g div{display:flex;align-items:center;justify-content:center;height:110px;padding:14px;border:1px solid var(--line);border-radius:14px}
+.wall img{width:100%;height:100%;object-fit:contain}
+.projs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;margin-top:28px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(10,37,64,.06)}
+.proj .pic{height:150px;border-radius:12px;background:var(--card);display:flex;align-items:center;justify-content:center;padding:18px;margin-bottom:16px}
+.proj .pic img{width:100%;height:100%;object-fit:contain}
+.proj .pic.shot{padding:0;overflow:hidden;border:1px solid var(--line)}
+.proj .pic.shot img{object-fit:cover;object-position:right top}
+.proj .pic.ic{background:var(--sea);color:var(--sky)}
+.proj .pic.ic svg{width:64px;height:64px}
+.proj .yr{font:600 14px "Hanken Grotesk",sans-serif;color:var(--pink);direction:ltr;text-align:start}
+.proj h3{margin:6px 0 4px}
+.proj .org{color:var(--mute);font-size:15px;margin:0}
+.proj .chips{margin-top:auto;padding-top:14px}
+/* view toggle + project map */
+.whead{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.seg{display:inline-flex;background:var(--card);border-radius:24px;padding:4px}
+.seg button{min-height:40px;padding:0 18px;border:0;border-radius:20px;background:transparent;font:600 15px "Readex Pro",sans-serif;color:var(--mute);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--sea);color:#fff}
+.seg button:focus-visible,.bub:focus-visible,.gl button:focus-visible,.guide button:focus-visible,.plist button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+[hidden]{display:none!important}
+.map{position:relative;margin-top:28px}
+.map svg.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg.lines path{fill:none;stroke:#bcd3ea;stroke-width:2;stroke-dasharray:6 7;animation:dash 18s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-260}}
+.bub{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;gap:10px;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:var(--ink);width:var(--w)}
+.bub .c{width:var(--s);height:var(--s);border-radius:50%;background:#fff;border:3px solid #dce6f1;box-shadow:0 14px 30px rgba(10,37,64,.12);overflow:hidden;display:flex;align-items:center;justify-content:center;transition:transform .25s,border-color .25s}
+.bub .c img{width:70%;height:70%;object-fit:contain}
+.bub .c.shot img{width:100%;height:100%;object-fit:cover;object-position:right top}
+.bub .c.ic{background:var(--sea);color:var(--sky)}.bub .c.ic svg{width:44%;height:44%}
+.bub .t{font-weight:600;font-size:14px;line-height:1.3;text-align:center}
+.bub:hover .c,.bub.hot .c{transform:scale(1.08);border-color:var(--pink)}
+.guide{display:flex;align-items:center;gap:14px;margin:20px auto 0;max-width:560px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;box-shadow:0 12px 30px rgba(10,37,64,.1)}
+.guide .av{flex:none;width:44px;height:44px;border-radius:50%;background:var(--sea);color:var(--sky);display:grid;place-items:center}
+.guide p{margin:0;flex:1;font-size:15px}
+.guide button{flex:none;min-height:40px;padding:0 16px;border-radius:20px;border:0;background:var(--pink);color:#fff;font:600 14px "Readex Pro",sans-serif;cursor:pointer}
+.proj .desc{margin:10px 0 0;font-size:15px;line-height:1.75;color:var(--ink,#1b2a3a)}
+.proj .feat{display:none;margin:14px 0 0;padding:0;list-style:none}
+.proj .feat li{position:relative;padding-inline-start:22px;margin:0 0 8px;font-size:15px;line-height:1.7}
+.proj .feat li::before{content:"";position:absolute;inset-inline-start:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.proj .more{display:inline-flex;align-items:center;line-height:1;align-self:flex-start;margin-top:14px;min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:#fff;color:inherit;font:600 14px "Readex Pro",sans-serif;cursor:pointer}
+.proj .more:hover{border-color:var(--pink);color:var(--pink)}
+dialog.pd .feat{display:block}
+dialog.pd .more{display:none}
+dialog.pd{overflow:auto}
+dialog.pd{border:0;border-radius:20px;padding:0;width:min(560px,92vw);max-height:88vh;box-shadow:0 40px 80px rgba(0,0,0,.4)}
+dialog.pd::backdrop{background:rgba(10,37,64,.6)}
+dialog.pd .proj{border:0;box-shadow:none;padding:22px}
+dialog.pd .pic{height:230px}
+dialog.pd .bar{display:flex;gap:8px;justify-content:space-between;padding:0 22px 20px}
+dialog.pd .bar button{min-height:42px;padding:0 16px;border-radius:21px;border:1px solid var(--line);background:#fff;font:600 14px "Readex Pro",sans-serif;cursor:pointer}
+dialog.pd .x{position:absolute;top:10px;inset-inline-end:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:18px;cursor:pointer;z-index:2}
+
+/* tech globe */
+.stackw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.gl{position:relative;width:100%;max-width:460px;aspect-ratio:1;margin-inline:auto;touch-action:pan-y;cursor:grab;user-select:none}
+.gl::before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(143,211,255,.25),rgba(15,49,87,.0) 70%);border:1px solid rgba(143,211,255,.18)}
+.gl.drag{cursor:grabbing}
+.gl button{position:absolute;left:0;top:0;white-space:nowrap;border:1px solid rgba(143,211,255,.35);background:var(--sea2);color:#e6f1fb;border-radius:16px;padding:5px 12px;font:600 14px "Hanken Grotesk",sans-serif;cursor:pointer;direction:ltr}
+.gl button.on{background:var(--pink);border-color:var(--pink);color:#fff}
+.panel{background:var(--sea2);border-radius:18px;padding:24px}
+.panel .tn{font:700 28px "Hanken Grotesk",sans-serif;color:var(--sky);direction:ltr;text-align:start}
+.panel .cnt{color:#c9d6e6;margin:4px 0 14px}
+.plist{display:flex;flex-direction:column;gap:8px}
+.plist button{text-align:start;min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid rgba(143,211,255,.2);background:rgba(255,255,255,.04);color:#fff;font:500 15px "Readex Pro",sans-serif;cursor:pointer}
+.plist button:hover{border-color:var(--sky)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;top:27px;inset-inline:12% 12%;height:2px;background:linear-gradient(90deg,var(--sky),var(--pink))}
+.steps div{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.steps.seen div{opacity:1;transform:none}
+.steps div:nth-child(2){transition-delay:.15s}.steps div:nth-child(3){transition-delay:.3s}.steps div:nth-child(4){transition-delay:.45s}
+.steps b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sea);color:var(--sky);font:700 15px "Hanken Grotesk",sans-serif;margin-bottom:12px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{color:var(--mute);margin:0;font-size:15px}
+
+/* mobile contact bar */
+.mbar{display:none}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr}.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}.stackw{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps::before{display:none}}
+@media(max-width:620px){nav{position:static}.time .r{grid-template-columns:1fr;gap:4px}
+ .steps{grid-template-columns:1fr}
+ body{padding-bottom:76px}
+ .mbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;position:fixed;inset-inline:0;bottom:0;z-index:9;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(10,37,64,.1)}
+ .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:24px;font-weight:600;font-size:15px;text-decoration:none;color:#fff;background:var(--sea)}
+ .mbar a.wa{background:#1fa855}.mbar a.ml{background:var(--pink)}
+ .mbar svg{width:20px;height:20px;flex:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.map svg.lines path{animation:none}.steps div{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <b><span lang="ar">محمد بخيت</span><span lang="en">Mohamed Bekhet</span></b>
+  <div class="links">
+    <a href="#work"><span lang="ar">المشاريع</span><span lang="en">Projects</span></a>
+    <a href="#ai"><span lang="ar">أدوات AI</span><span lang="en">AI tools</span></a>
+    <a href="#stack"><span lang="ar">التقنيات</span><span lang="en">Stack</span></a>
+    <a href="#career"><span lang="ar">الخبرة</span><span lang="en">Career</span></a>
+    <a href="#skills"><span lang="ar">المهارات</span><span lang="en">Skills</span></a>
+    <a href="#contact"><span lang="ar">تواصل</span><span lang="en">Contact</span></a>
+  </div>
+  <button id="lang" type="button" aria-label="Switch language">English</button>
+</div></nav>
+
+<header class="band hero"><div class="in">
+  <div>
+    <h1><span lang="ar">محمد <strong>بخيت</strong></span><span lang="en">Mohamed <strong>Bekhet</strong></span></h1>
+    <div class="role ltr">Tech Lead · Senior .NET Developer · Database Administrator · Implementer</div>
+    <p lang="ar">أكتر من عشر سنين في تحليل وبناء وإدارة أنظمة حكومية ومؤسسية: بوابات خدمات للمواطنين، أنظمة ERP وموارد بشرية ومرتبات، أنظمة إدارة عيادات (EMR)، ومتاجر إلكترونية بتطبيقات موبايل. بشتغل end-to-end من تحليل المتطلبات لحد التشغيل، بـ ASP.NET Core و Angular و Flutter و Java Spring، وبدير قواعد بيانات SQL Server و Oracle و MySQL و PostgreSQL و DB2 بـ High Availability وضبط أداء. حاليًا بقود فرق تطوير وبربط أنظمة CRM و ERP بالذكاء الاصطناعي عن طريق OpenAI ChatGPT.</p>
+    <p lang="en">10+ years analysing, building and running government and enterprise systems: citizen service portals, ERP, HR and payroll, clinic management (EMR) and e-commerce with mobile apps. I work end to end, from requirements to production, with ASP.NET Core, Angular, Flutter and Java Spring, and I administer SQL Server, Oracle, MySQL, PostgreSQL and DB2 with high availability and performance tuning. Today I lead development teams and connect CRM and ERP systems to AI through OpenAI ChatGPT.</p>
+    <div class="cta">
+      <a class="p" href="#work"><span lang="ar">شوف المشاريع</span><span lang="en">See projects</span></a>
+      <a class="s" href="#contact"><span lang="ar">تواصل معايا</span><span lang="en">Contact me</span></a>
+    </div>
+  </div>
+  <div class="wall">
+    <h2><span lang="ar">أهم المشاريع</span><span lang="en">Main Projects</span></h2>
+    <div class="g">
+      <div><img src="img/logo-shmff.png" alt="Social Housing &amp; Mortgage Finance Fund"></div>
+      <div><img src="img/logo-eda.png" alt="Egyptian Drug Authority"></div>
+      <div><img src="img/logo-mazars.svg" alt="Mazars"></div>
+      <div><img src="img/logo-gafi.png" alt="GAFI"></div>
+    </div>
+  </div>
+</div></header>
+
+<section class="stats"><div class="in">
+  <div><b data-to="10" data-suf="+">10+</b><span lang="ar">سنين في .NET وقواعد البيانات</span><span lang="en">years in .NET and databases</span></div>
+  <div><b data-to="2">2</b><span lang="ar">بوابة حكومية قومية</span><span lang="en">national government portals</span></div>
+  <div><b data-to="3">3</b><span lang="ar">جهات حكومية</span><span lang="en">government entities</span></div>
+  <div><b data-to="5">5</b><span lang="ar">قواعد بيانات: SQL Server و Oracle و MySQL و PostgreSQL و DB2</span><span lang="en">database platforms: SQL Server, Oracle, MySQL, PostgreSQL, DB2</span></div>
+</div></section>
+
+<section class="band" id="work"><div class="in">
+  <div class="whead">
+    <h2><span lang="ar">المشاريع</span><span lang="en">Projects</span></h2>
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" data-v="map" aria-pressed="true"><span lang="ar">خريطة</span><span lang="en">Map</span></button>
+      <button type="button" data-v="cards" aria-pressed="false"><span lang="ar">كروت</span><span lang="en">Cards</span></button>
+    </div>
+  </div>
+  <div class="map" id="map"><svg class="lines" aria-hidden="true"><path id="mapPath"/></svg></div>
+  <div class="guide" id="guide">
+    <span class="av" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z"/></svg></span>
+    <p></p>
+    <button type="button"><span lang="ar">افتحه</span><span lang="en">Open</span></button>
+  </div>
+  <div class="projs" id="cards" hidden>
+    <article class="proj">
+      <div class="pic"><img src="img/logo-shmff.png" alt="Citizen Services Portal logo" loading="lazy"></div>
+      <h3><span lang="ar">بوابة خدمات المواطنين</span><span lang="en">Citizen Services Portal</span></h3>
+      <p class="org"><span lang="ar">صندوق الإسكان الاجتماعي ودعم التمويل العقاري</span><span lang="en">Social Housing &amp; Mortgage Finance Fund</span></p>
+      <ul class="feat"><li><span lang="ar">Back-end: ASP.NET MVC و Web API و Entity Framework</span><span lang="en">Back-end: ASP.NET MVC, Web API, Entity Framework</span></li><li><span lang="ar">Front-end: Vue.js</span><span lang="en">Front-end: Vue.js</span></li><li><span lang="ar">قاعدة البيانات: SQL Server مع Always On و Log Shipping و Replication</span><span lang="en">Database: SQL Server with Always On, Log Shipping, Replication</span></li><li><span lang="ar">تكامل مع بوابات الدفع والـ SMS</span><span lang="en">Payment and SMS gateway integrations</span></li></ul>
+      <div class="chips"><span>ASP.NET MVC</span><span>Web API</span><span>Entity Framework</span><span>Vue.js</span><span>SQL Server</span><span>Always On</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic"><img src="img/logo-eda.png" alt="Cosmetics Registration Portal logo" loading="lazy"></div>
+      <h3><span lang="ar">بوابة تسجيل مستحضرات التجميل</span><span lang="en">Cosmetics Registration Portal</span></h3>
+      <p class="org"><span lang="ar">هيئة الدواء المصرية</span><span lang="en">Egyptian Drug Authority</span></p>
+      <ul class="feat"><li><span lang="ar">Back-end: ASP.NET MVC و Web API</span><span lang="en">Back-end: ASP.NET MVC, Web API</span></li><li><span lang="ar">Front-end: jQuery</span><span lang="en">Front-end: jQuery</span></li><li><span lang="ar">Workflow وأرشفة: OpenText</span><span lang="en">Workflow &amp; archiving: OpenText</span></li><li><span lang="ar">قاعدة البيانات: SQL Server</span><span lang="en">Database: SQL Server</span></li></ul>
+      <div class="chips"><span>ASP.NET MVC</span><span>Web API</span><span>jQuery</span><span>OpenText</span><span>SQL Server</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic"><img src="img/logo-gafi.png" alt="Free Zones Systems logo" loading="lazy"></div>
+      <h3><span lang="ar">أنظمة المناطق الحرة</span><span lang="en">Free Zones Systems</span></h3>
+      <p class="org"><span lang="ar">الهيئة العامة للاستثمار والمناطق الحرة</span><span lang="en">General Authority for Investment &amp; Free Zones (GAFI)</span></p>
+      <ul class="feat"><li><span lang="ar">Back-end: Java Spring و RESTful services</span><span lang="en">Back-end: Java Spring, RESTful services</span></li><li><span lang="ar">Front-end: Angular</span><span lang="en">Front-end: Angular</span></li><li><span lang="ar">قاعدة البيانات: PostgreSQL</span><span lang="en">Database: PostgreSQL</span></li></ul>
+      <div class="chips"><span>Java Spring</span><span>Angular</span><span>PostgreSQL</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic"><img src="img/logo-highdisc.png" alt="High Discount logo" loading="lazy"></div>
+      <h3><span lang="ar">هاي ديسكونت: صيدلية أونلاين</span><span lang="en">High Discount: Online Pharmacy</span></h3>
+      <p class="org"><span lang="ar">موقع + تطبيق موبايل + CRM</span><span lang="en">Website + mobile app + CRM</span></p>
+      <p class="desc"><span lang="ar">صيدلية أونلاين: موقع وتطبيق موبايل للعملاء، و CRM لإدارة الطلبات والعملاء.</span><span lang="en">An online pharmacy: a website and mobile app for customers, plus a CRM to manage orders and customers.</span></p>
+      <ul class="feat"><li><span lang="ar">تطبيق Flutter للأندرويد منشور على Google Play بالعربي والإنجليزي</span><span lang="en">Flutter Android app on Google Play, in Arabic and English</span></li><li><span lang="ar">موقع Angular بالأقسام والبراندات وسلة المشتريات</span><span lang="en">Angular storefront with categories, brands and a cart</span></li><li><span lang="ar">تتبع الطلبات والإشعارات</span><span lang="en">Order tracking and notifications</span></li><li><span lang="ar">CRM و Web API بـ .NET Core على SQL Server</span><span lang="en">CRM and .NET Core Web API on SQL Server</span></li></ul>
+      <div class="chips"><span>Flutter</span><span>Angular</span><span>.NET Core</span><span>Web API</span><span>SQL Server</span></div>
+      <a class="url" href="https://highdisc.store/" target="_blank" rel="noopener">highdisc.store ↗</a>
+      <a class="url" href="https://play.google.com/store/apps/details?id=com.epharmacy.epharma" target="_blank" rel="noopener">Google Play ↗</a>
+    </article>
+    <article class="proj">
+      <div class="pic shot"><img src="img/tabib.jpg" alt="Tabib Expert EMR screenshot" loading="lazy"></div>
+      <h3><span lang="ar">طبيب إكسبرت: نظام إدارة العيادات</span><span lang="en">Tabib Expert: Clinic EMR</span></h3>
+      <p class="org"><span lang="ar">سجلات طبية، حجوزات، معمل وأشعة، مالية</span><span lang="en">Medical records, bookings, lab &amp; radiology, finance</span></p>
+      <p class="desc"><span lang="ar">نظام متكامل لإدارة العيادات والمراكز الطبية، من الاستقبال لحد التقارير المالية.</span><span lang="en">A complete system for clinics and medical centers, from reception to financial reports.</span></p>
+      <ul class="feat"><li><span lang="ar">استقبال وقائمة انتظار وحجوزات المواعيد</span><span lang="en">Reception, waiting list and appointment booking</span></li><li><span lang="ar">تسجيل المرضى والبحث عنهم وسجل طبي إلكتروني (EMR)</span><span lang="en">Patient registration, search and electronic medical records (EMR)</span></li><li><span lang="ar">كشوفات الأطباء ونتائج المعمل والأشعة</span><span lang="en">Doctor visits plus lab and radiology results</span></li><li><span lang="ar">مالية متقدمة وتحليلات ولوحة تحكم رئيسية</span><span lang="en">Advanced finance, analytics and a main dashboard</span></li><li><span lang="ar">إدارة الأطباء والصلاحيات والإعدادات</span><span lang="en">Doctor, permission and settings management</span></li></ul>
+      <div class="chips"><span>Angular</span><span>ASP.NET Core</span><span>Web API</span><span>SQL Server</span><span>Tailwind CSS</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M8 24 32 10l24 14z"/><path d="M14 28v20M26 28v20M38 28v20M50 28v20M8 52h48"/></svg></div>
+      <h3><span lang="ar">أنظمة بنك استثمار</span><span lang="en">Investment Bank Systems</span></h3>
+      <p class="org"><span lang="ar">بنك استثمار</span><span lang="en">Investment bank</span></p>
+      <p class="desc"><span lang="ar">أنظمة بنكية لبنك استثمار، بتجمع بين أنظمة PowerBuilder القديمة وخدمات حديثة.</span><span lang="en">Banking systems for an investment bank, combining legacy PowerBuilder systems with modern services.</span></p>
+      <ul class="feat"><li><span lang="ar">تطوير وصيانة شاشات وتقارير PowerBuilder</span><span lang="en">Development and maintenance of PowerBuilder screens and reports</span></li><li><span lang="ar">إدارة SQL Server: Backup/Restore و SQL Agent Jobs وصلاحيات Least-privilege</span><span lang="en">SQL Server admin: backup/restore, SQL Agent jobs, least-privilege security</span></li><li><span lang="ar">تحسين الأداء وحل مشاكل الـ Blocking والـ Deadlocks</span><span lang="en">Performance tuning and fixing blocking and deadlocks</span></li></ul>
+      <div class="chips"><span>PowerBuilder</span><span>SQL Server</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic"><img src="img/logo-mazars.svg" alt="HR &amp; Payroll System logo" loading="lazy"></div>
+      <h3><span lang="ar">نظام موارد بشرية ومرتبات</span><span lang="en">HR &amp; Payroll System</span></h3>
+      <p class="org"><span lang="ar">MAZARS</span><span lang="en">MAZARS</span></p>
+      <p class="desc"><span lang="ar">نظام موارد بشرية ومرتبات لإدارة بيانات الموظفين وحساب الرواتب.</span><span lang="en">An HR and payroll system for employee data and salary processing.</span></p>
+      <ul class="feat"><li><span lang="ar">ملفات الموظفين وحساب المرتبات الشهرية</span><span lang="en">Employee records and monthly payroll</span></li><li><span lang="ar">تقارير Crystal Reports</span><span lang="en">Crystal Reports reporting</span></li><li><span lang="ar">تنفيذ النظام عند العملاء وتدريب المستخدمين</span><span lang="en">On-site implementation and user training</span></li></ul>
+      <div class="chips"><span>C#</span><span>ASP.NET</span><span>Crystal Reports</span><span>SQL Server</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic shot"><img src="img/erp.jpg" alt="ERP System screenshot" loading="lazy"></div>
+      <h3><span lang="ar">نظام ERP</span><span lang="en">ERP System</span></h3>
+      <p class="org"><span lang="ar">Nexus ERP</span><span lang="en">Nexus ERP</span></p>
+      <p class="desc"><span lang="ar">نظام ERP متكامل فيه أكتر من 24 موديول ومساعد ذكاء اصطناعي، من المخازن والمشتريات لحد الحسابات العامة والمرتبات.</span><span lang="en">A complete ERP with 24+ modules and an AI assistant, from inventory and purchasing to the general ledger and payroll.</span></p>
+      <ul class="feat"><li><span lang="ar">الحسابات العامة والعملاء والموردين (AR / AP)</span><span lang="en">General Ledger, Accounts Receivable, Accounts Payable</span></li><li><span lang="ar">التوجيه المحاسبي الآلي: كل مستند بيعمل قيده في الأستاذ العام</span><span lang="en">Automatic GL posting profiles: every document posts its own journal entry</span></li><li><span lang="ar">الخزينة والبنوك والموازنات</span><span lang="en">Treasury, banks and budgeting</span></li><li><span lang="ar">الأصول الثابتة والإهلاك الآلي</span><span lang="en">Fixed assets with automatic depreciation</span></li><li><span lang="ar">إقفال الفترات والسنة المالية وإعادة تقييم العملات</span><span lang="en">Period and year-end closing, FX revaluation</span></li><li><span lang="ar">البيانات الأساسية والأصناف والمخازن وحركات المخزون</span><span lang="en">Master data, items, warehouses and stock movements</span></li><li><span lang="ar">الجرد الفعلي وتسويات الجرد والتحويل بين المخازن</span><span lang="en">Physical counts, stock adjustments and inter-store transfers</span></li><li><span lang="ar">المشتريات: طلبات الشراء وطلبات عروض الأسعار وأوامر الشراء والاستلام وفحص الجودة</span><span lang="en">Purchasing: requisitions, RFQs, purchase orders, receipts and quality checks</span></li><li><span lang="ar">المبيعات والتوزيع: عروض الأسعار وأوامر البيع وأذون التسليم والفواتير والمرتجعات وحدود الائتمان</span><span lang="en">Sales &amp; distribution: quotations, sales orders, delivery notes, invoices, returns and credit limits</span></li><li><span lang="ar">التصنيع والصيانة الفنية</span><span lang="en">Manufacturing and technical maintenance</span></li><li><span lang="ar">CRM والمشاريع</span><span lang="en">CRM and projects</span></li><li><span lang="ar">الموارد البشرية والمرتبات</span><span lang="en">Human resources and payroll</span></li><li><span lang="ar">البيع بالتقسيط والاعتمادات المستندية (Trade Finance)</span><span lang="en">Installment sales and letters of credit (trade finance)</span></li><li><span lang="ar">الخدمات والعدادات وفواتير المرافق، والزراعة</span><span lang="en">Service &amp; metering, utility billing, agriculture</span></li><li><span lang="ar">إدارة المستندات والتقارير والتكامل</span><span lang="en">Document management, reporting and integration</span></li><li><span lang="ar">تعدد الشركات والفروع وسلاسل الترقيم الآلي</span><span lang="en">Multi-company, branches and automatic numbering series</span></li><li><span lang="ar">صلاحيات المستخدمين لكل موديول ومساعد AI داخل النظام</span><span lang="en">Per-module user permissions and a built-in AI assistant</span></li></ul>
+      <div class="chips"><span>C#</span><span>ASP.NET Core Web API</span><span>Angular</span><span>AI</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic shot"><img src="img/mostashar.jpg" alt="Mostashark law office system screenshot" loading="lazy"></div>
+      <h3><span lang="ar">مستشارك: نظام إدارة مكاتب المحاماة</span><span lang="en">Mostashark: Law Office Management</span></h3>
+      <p class="org"><span lang="ar">ويب + تطبيقين موبايل (للمحامين وللموكلين)</span><span lang="en">Web + two mobile apps (lawyers and clients)</span></p>
+      <p class="desc"><span lang="ar">منصة SaaS لمكاتب المحاماة في مصر، بتخدم أكتر من مكتب، من القضايا والجلسات لحد الأتعاب وبوابة الموكل.</span><span lang="en">A multi-office SaaS platform for law firms in Egypt, from cases and hearings to fees and a client portal.</span></p>
+      <ul class="feat"><li><span lang="ar">الملفات والقضايا والجلسات والرول والمهام والمواعيد</span><span lang="en">Files, cases, hearings and court rolls, tasks and appointments</span></li><li><span lang="ar">مستندات مشفرة بإصدارات (AES-256-GCM) وتوكيلات وعقود واستشارات وتحكيم</span><span lang="en">Encrypted, versioned documents (AES-256-GCM), powers of attorney, contracts, consultations and arbitration</span></li><li><span lang="ar">قوالب Word تلقائية (OpenXML) وكشف تعارض المصالح</span><span lang="en">Automatic Word templates (OpenXML) and conflict-of-interest checks</span></li><li><span lang="ar">الأتعاب والأقساط والدفعات الجزئية وكشف حساب Excel / PDF</span><span lang="en">Fees, installments, partial payments and Excel / PDF account statements</span></li><li><span lang="ar">بوابة موكل منفصلة وتطبيقين Flutter للمحامين وللموكلين، والويب يشتغل PWA</span><span lang="en">A separate client portal, two Flutter apps for lawyers and clients, and an installable PWA</span></li><li><span lang="ar">اشتراكات وحدود استخدام، وإشعارات متعددة القنوات و Web Push</span><span lang="en">Subscriptions and quotas, multi-channel notifications and Web Push</span></li><li><span lang="ar">أمان: JWT و Refresh Token و MFA (TOTP) وسجل تدقيق وعزل بيانات كل مكتب، واختبارات تكامل xUnit</span><span lang="en">Security: JWT, refresh tokens, MFA (TOTP), audit log, per-office data isolation, and xUnit integration tests</span></li></ul>
+      <div class="chips"><span>ASP.NET Core</span><span>Web API</span><span>EF Core</span><span>Angular</span><span>Flutter</span><span>SQL Server</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic"><img src="img/logo-yalla.png" alt="Yalla Nedrs Arabi logo" loading="lazy"></div>
+      <h3><span lang="ar">يلا ندرس عربي: منصة تعليمية</span><span lang="en">Yalla Nedrs Arabi: Learning Platform</span></h3>
+      <p class="org"><span lang="ar">منصة لتعليم اللغة العربية للأطفال</span><span lang="en">Arabic-learning platform for kids</span></p>
+      <p class="desc"><span lang="ar">منصة عربية تعليمية فيها كورسات وأوراق عمل وألعاب تفاعلية، وبوابات للطالب والمعلم وولي الأمر.</span><span lang="en">An Arabic learning platform with courses, worksheets and interactive games, plus student, teacher and parent portals.</span></p>
+      <ul class="feat"><li><span lang="ar">بوابات للطالب والطفل والمعلم وولي الأمر ولوحة إدارة</span><span lang="en">Student, child, teacher and parent portals plus an admin dashboard</span></li><li><span lang="ar">أكتر من 30 لعبة تفاعلية للقراءة والنحو والتجويد</span><span lang="en">30+ interactive games for reading, grammar and tajweed</span></li><li><span lang="ar">بنك أسئلة ومحاولات ونتائج محفوظة لكل طالب</span><span lang="en">A question bank with saved attempts and results for each student</span></li><li><span lang="ar">كورسات وأوراق عمل وأنشطة PowerPoint وشهادات</span><span lang="en">Courses, worksheets, PowerPoint activities and certificates</span></li><li><span lang="ar">سبورة تفاعلية مباشرة (Liveblocks) ورفع ملفات على AWS S3</span><span lang="en">A live collaborative whiteboard (Liveblocks) and file uploads to AWS S3</span></li><li><span lang="ar">حسابات بـ JWT واسترجاع كلمة السر بالإيميل ومدونة</span><span lang="en">JWT accounts, password reset by email, and a blog</span></li></ul>
+      <div class="chips"><span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>PostgreSQL</span><span>AWS S3</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic shot"><img src="img/otlobni.jpg" alt="Otlobni home services dashboard screenshot" loading="lazy"></div>
+      <h3><span lang="ar">أطلبني: منصة الخدمات المنزلية</span><span lang="en">Otlobni: Home Services Platform</span></h3>
+      <p class="org"><span lang="ar">لوحة إدارة + تطبيقين موبايل (للعميل وللفني)</span><span lang="en">Admin dashboard + two mobile apps (customer and technician)</span></p>
+      <p class="desc"><span lang="ar">منصة لحجز الخدمات المنزلية زي التنظيف والكهرباء والسباكة والصيانة، من الطلب لحد التنفيذ والدفع.</span><span lang="en">A platform for booking home services such as cleaning, electrical, plumbing and maintenance, from request to completion and payment.</span></p>
+      <ul class="feat"><li><span lang="ar">تطبيق Flutter للعميل: تصفح الخدمات والحجز بالمواعيد والسلة والكوبونات وتتبع الطلب</span><span lang="en">Flutter customer app: browse services, book time slots, cart, coupons and order tracking</span></li><li><span lang="ar">تطبيق Flutter للفني لاستلام الطلبات وتنفيذها، مع دخول بـ OTP</span><span lang="en">Flutter technician app to receive and complete jobs, with OTP sign-in</span></li><li><span lang="ar">لوحة إدارة Angular عربي RTL: الطلبات والتوزيع و SLA والفنيين والعملاء والباقات</span><span lang="en">Arabic RTL Angular admin: orders, dispatch and SLA, technicians, customers and packages</span></li><li><span lang="ar">المدفوعات والمحفظة والتقارير والمخزون والمشتريات</span><span lang="en">Payments, wallet, reports, inventory and procurement</span></li><li><span lang="ar">BFF بـ ASP.NET Core بجلسات HttpOnly cookies، وعميل Dart typed للـ API</span><span lang="en">ASP.NET Core BFF with HttpOnly cookie sessions, and a typed Dart API client</span></li><li><span lang="ar">Web API بـ ASP.NET Core 10 و EF Core على SQL Server، وتشغيل بـ Docker</span><span lang="en">ASP.NET Core 10 Web API with EF Core on SQL Server, running on Docker</span></li></ul>
+      <div class="chips"><span>Flutter</span><span>Angular</span><span>ASP.NET Core</span><span>Web API</span><span>EF Core</span><span>SQL Server</span><span>Docker</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M8 34h48c0 12-10 20-24 20S8 46 8 34z"/><path d="M4 34h56"/><path d="M32 30c0-10 6-18 16-20-1 10-7 18-16 20z"/><path d="M32 30c-2-7-7-11-14-12 1 7 6 11 14 12z"/></svg></div>
+      <h3><span lang="ar">Bite: منصة بيع فائض الطعام</span><span lang="en">Bite: Surplus Food Marketplace</span></h3>
+      <p class="org"><span lang="ar">تطبيق للعميل + تطبيق للمندوب + لوحات إدارة ومطاعم</span><span lang="en">Customer app + driver app + admin and restaurant panels</span></p>
+      <p class="desc"><span lang="ar">سوق متعدد البائعين للمطاعم بتبيع فائض الأكل بخصم، بتطبيقات للعميل والمندوب ولوحات للإدارة والمطاعم.</span><span lang="en">A multi-vendor marketplace where restaurants sell surplus food at a discount, with customer and driver apps plus admin and restaurant panels.</span></p>
+      <ul class="feat"><li><span lang="ar">دورة الطلب كاملة بـ State Machine، وعروض بعداد تنازلي وكوبونات</span><span lang="en">The full order lifecycle as a state machine, countdown offers and coupons</span></li><li><span lang="ar">تتبع المندوب بالـ GPS لحظيًا وشات مباشر بين العميل والمندوب بـ SignalR</span><span lang="en">Live GPS driver tracking and real-time customer-driver chat over SignalR</span></li><li><span lang="ar">Google Maps وخريطة أسطول حية للإدارة ورسم مناطق التوصيل (Geofencing)</span><span lang="en">Google Maps, a live fleet map for admins and drawing delivery zones (geofencing)</span></li><li><span lang="ar">نظام مالي: Ledger و عمولات وتسويات وحد كاش للدفع عند الاستلام</span><span lang="en">Finance: ledger, commissions, settlements and a cash limit for cash on delivery</span></li><li><span lang="ar">دخول بـ OTP و Google، وإشعارات Firebase وبوابة SMS</span><span lang="en">OTP and Google sign-in, Firebase push notifications and an SMS gateway</span></li><li><span lang="ar">تقارير للإدارة والمطاعم وكاش Redis، وتشغيل بـ Docker و Nginx</span><span lang="en">Reports for admins and restaurants, Redis caching, and deployment on Docker and Nginx</span></li></ul>
+      <div class="chips"><span>Flutter</span><span>ASP.NET Core</span><span>Angular</span><span>PostgreSQL</span><span>SignalR</span><span>Redis</span><span>Firebase</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 24 32 12l28 12-28 12z"/><path d="M16 30v12c0 5 7 9 16 9s16-4 16-9V30"/><path d="M60 24v16"/></svg></div>
+      <h3><span lang="ar">نظام إدارة المدارس</span><span lang="en">School Management System</span></h3>
+      <p class="org"><span lang="ar">ويب + تطبيق موبايل (ولي الأمر والطالب والمعلم)</span><span lang="en">Web + mobile app (parents, students and teachers)</span></p>
+      <p class="desc"><span lang="ar">نظام متكامل للمدارس والمراكز التعليمية، من القبول والتسجيل لحد الامتحانات والمصروفات والتقارير.</span><span lang="en">A complete system for schools and education centers, from admissions and enrollment to exams, fees and reports.</span></p>
+      <ul class="feat"><li><span lang="ar">القبول والطلاب وأولياء الأمور والتسجيل</span><span lang="en">Admissions, students, guardians and enrollment</span></li><li><span lang="ar">الإعداد الأكاديمي والجداول والحضور والغياب</span><span lang="en">Academic setup, timetables and attendance</span></li><li><span lang="ar">المصروفات والأقساط والتحصيل والخصومات</span><span lang="en">Fees, installments, collection and discounts</span></li><li><span lang="ar">التعلم الإلكتروني والواجبات والامتحانات والنتائج والشهادات</span><span lang="en">E-learning, assignments, exams, results and certificates</span></li><li><span lang="ar">بوابات لولي الأمر والطالب والمعلم وتطبيق Flutter، ورسائل لحظية بـ SignalR</span><span lang="en">Parent, student and teacher portals, a Flutter app, and real-time messaging over SignalR</span></li><li><span lang="ar">الموارد البشرية والمرتبات والنقل والمكتبة والمخازن والمشتريات</span><span lang="en">HR and payroll, transport, library, inventory and purchasing</span></li><li><span lang="ar">Clean Architecture و CQRS و Multi-Tenant وصلاحيات RBAC وتقارير إدارية</span><span lang="en">Clean Architecture, CQRS, multi-tenancy, RBAC permissions and executive reports</span></li></ul>
+      <div class="chips"><span>ASP.NET Core</span><span>Angular</span><span>Flutter</span><span>SQL Server</span><span>EF Core</span><span>Redis</span><span>SignalR</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic shot"><img src="img/marketplace.jpg" alt="Multi-Vendor Marketplace" loading="lazy"></div>
+      <h3><span lang="ar">منصة متاجر متعددة وتوصيل</span><span lang="en">Multi-Vendor Marketplace &amp; Delivery</span></h3>
+      <p class="org"><span lang="ar">لوحة تشغيل Angular + تطبيق للعميل + تطبيق للمندوب</span><span lang="en">Angular operations console + customer app + driver app</span></p>
+      <p class="desc"><span lang="ar">سوق إلكتروني متعدد التجار بطلب رئيسي وطلبات فرعية لكل تاجر، مع توزيع ذكي على المندوبين ودفع أونلاين وتسويات مالية.</span><span lang="en">A multi-vendor marketplace with a parent order and a suborder per vendor, smart driver dispatch, online payments and financial settlements.</span></p>
+      <ul class="feat"><li><span lang="ar">تسجيل التجار والمندوبين بمستندات ومراجعة وتنبيهات انتهاء وإيقاف تلقائي</span><span lang="en">Vendor and driver onboarding with documents, review, expiry alerts and automatic suspension</span></li><li><span lang="ar">كتالوج بأصناف وإضافات ومخزون وحجز كميات وقت الدفع</span><span lang="en">A catalog with variants, modifiers, inventory and stock reservation at checkout</span></li><li><span lang="ar">توزيع الطلبات على أقرب مندوب بالتقييم والمسافة، وتتبع لحظي بـ Google Maps و SignalR</span><span lang="en">Dispatch to the best driver by rating and distance, with live tracking over Google Maps and SignalR</span></li><li><span lang="ar">دفع أونلاين بـ Paymob (كارت ومحفظة) و Webhooks ومطابقة واسترداد</span><span lang="en">Paymob online payments (card and wallet), webhooks, reconciliation and refunds</span></li><li><span lang="ar">محفظة للعميل وحسابات للتجار والمندوبين وتسويات وتحصيل الدفع عند الاستلام</span><span lang="en">Customer wallet, vendor and driver ledgers, settlements and cash-on-delivery collection</span></li><li><span lang="ar">تقييمات و CMS بلغتين ودعم فني وتقارير CSV / Excel / PDF</span><span lang="en">Reviews, a bilingual CMS, support cases and CSV / Excel / PDF reports</span></li><li><span lang="ar">JWT و Refresh Tokens وصلاحيات بالأدوار و Outbox و Audit Log</span><span lang="en">JWT with refresh tokens, role-based access, an outbox and an audit log</span></li></ul>
+      <div class="chips"><span>ASP.NET Core</span><span>EF Core</span><span>SQL Server</span><span>Angular</span><span>Flutter</span><span>SignalR</span><span>Docker</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic shot"><img src="img/carwash.jpg" alt="Car Wash Management System" loading="lazy"></div>
+      <h3><span lang="ar">نظام إدارة مغاسل السيارات</span><span lang="en">Car Wash Management System</span></h3>
+      <p class="org"><span lang="ar">نظام ERP لسلاسل المغاسل متعددة الفروع</span><span lang="en">ERP for multi-branch car wash chains</span></p>
+      <p class="desc"><span lang="ar">نظام متكامل لإدارة مغاسل السيارات بفروعها، من الحجز وأوامر الخدمة ونقطة البيع لحد الحسابات والمخازن والموظفين.</span><span lang="en">A complete system for running car wash branches, from bookings, service orders and the point of sale to accounting, inventory and staff.</span></p>
+      <ul class="feat"><li><span lang="ar">الحجوزات وطابور الانتظار وأماكن الغسيل ومراحل أمر الخدمة</span><span lang="en">Bookings, the waiting queue, service bays and service-order stages</span></li><li><span lang="ar">نقطة بيع بجلسات وأجهزة، وفواتير ومدفوعات ومرتجعات</span><span lang="en">A point of sale with sessions and devices, invoices, payments and credit notes</span></li><li><span lang="ar">العملاء وسياراتهم وباقات الاشتراك وبرنامج الولاء وكروت الهدايا</span><span lang="en">Customers and their vehicles, subscription packages, a loyalty program and gift cards</span></li><li><span lang="ar">خصومات وكوبونات وساعات سعيدة وعروض اشترِ واحصل</span><span lang="en">Discounts, coupons, happy hours and buy-X-get-Y offers</span></li><li><span lang="ar">المخازن والمشتريات والموردين وتكلفة الخدمة بالمواد المستهلكة</span><span lang="en">Inventory, purchasing, vendors and service costing from consumables</span></li><li><span lang="ar">الحسابات العامة والخزينة والبنوك والشيكات ومراكز التكلفة والأصول الثابتة</span><span lang="en">General ledger, treasury, banks, cheques, cost centers and fixed assets</span></li><li><span lang="ar">الموظفين والحضور والمرتبات والعمولات، وأرباح وخسائر لكل فرع</span><span lang="en">Employees, attendance, payroll and commissions, plus profit and loss per branch</span></li></ul>
+      <div class="chips"><span>ASP.NET Core</span><span>Web API</span><span>EF Core</span><span>SQL Server</span><span>Next.js</span><span>Angular</span><span>JWT</span></div>
+    </article>
+    <article class="proj">
+      <div class="pic ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><ellipse cx="32" cy="14" rx="20" ry="7"/><path d="M12 14v36c0 4 9 7 20 7s20-3 20-7V14M12 26c0 4 9 7 20 7s20-3 20-7M12 38c0 4 9 7 20 7s20-3 20-7"/></svg></div>
+      <h3><span lang="ar">ترحيل البيانات</span><span lang="en">Data Migration</span></h3>
+      <p class="org"><span lang="ar">بين الأنظمة القديمة والجديدة</span><span lang="en">Legacy to new systems</span></p>
+      <p class="desc"><span lang="ar">ترحيل وترقية قواعد البيانات بين السيرفرات والإصدارات، ونقل البيانات بين SQL Server و Oracle.</span><span lang="en">Database migrations and upgrades across servers and versions, and data transfer between SQL Server and Oracle.</span></p>
+      <ul class="feat"><li><span lang="ar">باكدجات SSIS وسكريبتات T-SQL للنقل والتحويل</span><span lang="en">SSIS packages and T-SQL scripts for transfer and transformation</span></li><li><span lang="ar">نقل البيانات بين SQL Server و Oracle</span><span lang="en">Data transfer between SQL Server and Oracle</span></li><li><span lang="ar">جدولة المهام بـ SQL Agent Jobs</span><span lang="en">Scheduled SQL Agent jobs</span></li><li><span lang="ar">مراجعة سلامة البيانات بعد الترحيل</span><span lang="en">Data integrity checks after migration</span></li></ul>
+      <div class="chips"><span>SSIS</span><span>T-SQL</span><span>SQL Server</span><span>Oracle</span><span>SQL Agent</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band side" id="ai"><div class="in">
+  <h2><span lang="ar">الذكاء الاصطناعي والأتمتة</span><span lang="en">AI &amp; automation</span></h2>
+  <div class="more">
+    <article><h3><span lang="ar">ربط CRM و ERP بالذكاء الاصطناعي</span><span lang="en">AI-powered CRM &amp; ERP</span></h3><div class="flow"><span>OpenAI ChatGPT</span><span>.NET Core</span><span>Web API</span><span>SQL Server</span></div></article>
+    <article><h3><span lang="ar">LLM محلي و RAG وأتمتة</span><span lang="en">Local LLM, RAG &amp; automation</span></h3><div class="flow"><span>Local LLM</span><span>RAG</span><span>Embeddings</span><span>Automation</span><span>Python</span></div></article>
+    <article><h3>Episode Factory</h3><div class="flow"><span>Python</span><span>OpenAI ChatGPT</span><span>Claude</span><span>Gemini</span><span>ffmpeg</span><span>YAML</span></div></article>
+    <article><h3>motion-kit</h3><div class="flow"><span>Whisper</span><span>LLM</span><span>JSON</span><span>Playwright</span></div></article>
+  </div>
+</div></section>
+
+<section class="band side" id="stack" style="background:var(--sea2)"><div class="in">
+  <h2><span lang="ar">التقنيات اللي بشتغل بيها</span><span lang="en">The stack I work with</span></h2>
+  <p class="lead"><span lang="ar">اسحب الكورة ولفّها، ودوس على أي تقنية تشوف المشاريع اللي اتعملت بيها.</span><span lang="en">Drag to spin the globe, and tap any technology to see the projects built with it.</span></p>
+  <div class="stackw">
+    <div class="gl" id="globe"></div>
+    <div class="panel" style="background:var(--sea)">
+      <div class="tn" id="tName"></div>
+      <p class="cnt" id="tCount"></p>
+      <div class="plist" id="tList"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="how"><div class="in">
+  <h2><span lang="ar">من الفكرة لنظام شغّال</span><span lang="en">From idea to a running system</span></h2>
+  <div class="steps" id="steps">
+    <div><b>01</b><h3><span lang="ar">تحليل المتطلبات</span><span lang="en">Requirements</span></h3><p><span lang="ar">بفهم الشغل مع أصحابه وبحوّله لمتطلبات واضحة.</span><span lang="en">I work with the business and turn it into clear requirements.</span></p></div>
+    <div><b>02</b><h3><span lang="ar">تصميم النظام وقاعدة البيانات</span><span lang="en">Architecture &amp; data</span></h3><p><span lang="ar">بنية وقاعدة بيانات مصممة على حجم الشغل الحقيقي.</span><span lang="en">Architecture and a database designed for real-world load.</span></p></div>
+    <div><b>03</b><h3><span lang="ar">التطوير والتكامل</span><span lang="en">Build &amp; integrate</span></h3><p><span lang="ar">Back-end و Front-end وربط مع البنوك وبوابات الدفع والأنظمة التانية.</span><span lang="en">Back end, front end and integrations with banks, payment gateways and other systems.</span></p></div>
+    <div><b>04</b><h3><span lang="ar">التشغيل والدعم</span><span lang="en">Launch &amp; run</span></h3><p><span lang="ar">نشر، High Availability، ضبط أداء ومتابعة بعد التشغيل.</span><span lang="en">Deployment, high availability, tuning and support after go-live.</span></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="career" style="background:var(--card)"><div class="in">
+  <h2><span lang="ar">الخبرة العملية</span><span lang="en">Career</span></h2>
+  <div class="time" id="timeList"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="in">
+  <h2><span lang="ar">المهارات</span><span lang="en">Skills</span></h2>
+  <div class="skills" id="skillList"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="in">
+  <div class="ch">
+    <h2><span lang="ar">نشتغل سوا؟</span><span lang="en">Let's work together</span></h2>
+    <p><span lang="ar">متاح لمشاريع .NET وقواعد البيانات والتكاملات.</span><span lang="en">Available for .NET, database and integration projects.</span></p>
+  </div>
+  <ul class="cl">
+    <li><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><small><span lang="ar">الإيميل</span><span lang="en">Email</span></small><a class="big" href="mailto:mohamed_mashhot@hotmail.com">mohamed_mashhot@hotmail.com</a></div></li>
+    <li><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small><span lang="ar">الموبايل وواتساب</span><span lang="en">Phone &amp; WhatsApp</span></small><a class="big" href="tel:+201105671623">+20 110 567 1623</a></div></li>
+    <li><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small><span lang="ar">المكان</span><span lang="en">Location</span></small><span class="big loc"><span lang="ar">الجيزة، مصر</span><span lang="en">Giza, Egypt</span></span></div></li>
+  </ul>
+</div></section>
+
+<footer><span lang="ar">بكالوريوس تجارة، محاسبة — جامعة المنوفية · كورسات ITI · العربية: اللغة الأم · الإنجليزية: جيد</span><span lang="en">B.Com, Accounting — Menofia University · ITI courses · Arabic: native · English: good</span></footer>
+
+<dialog class="pd" id="pd" aria-label="Project">
+  <button class="x" type="button" aria-label="Close">✕</button>
+  <div id="pdBody"></div>
+  <div class="bar">
+    <button type="button" data-step="-1"><span lang="ar">→ السابق</span><span lang="en">← Previous</span></button>
+    <button type="button" data-step="1"><span lang="ar">التالي ←</span><span lang="en">Next →</span></button>
+  </div>
+</dialog>
+
+<div class="mbar">
+  <a class="wa" href="https://wa.me/201105671623" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+  <a href="tel:+201105671623"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span lang="ar">اتصل</span><span lang="en">Call</span></a>
+  <a class="ml" href="mailto:mohamed_mashhot@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span lang="ar">إيميل</span><span lang="en">Email</span></a>
+</div>
+
+<script>
+{
+const T=(a,e)=>`<span lang="ar">${a}</span><span lang="en">${e}</span>`;
+const time=[
+ {d:T('2023 – الآن','2023 – now'),t:'Senior .NET Developer / DBA',c:['إنتيميت (Intemate-eg)، مصر الجديدة، القاهرة','Intemate-eg, Heliopolis, Cairo'],
+  l:[['تحليل متطلبات وبناء أنظمة للهيئة العامة للاستثمار والمناطق الحرة (GAFI) وبنك استثمار.','Requirements analysis and development of systems for GAFI (General Authority for Investment &amp; Free Zones) and an investment bank.'],['.NET و Java Spring و PowerBuilder، وإدارة SQL Server و Oracle: نسخ احتياطي، صلاحيات، ضبط أداء.','.NET, Java Spring and PowerBuilder; SQL Server and Oracle administration: backups, security, tuning.'],['مراجعة الكود وتوجيه المطورين الجدد.','Code reviews and mentoring junior developers.']]},
+ {d:'2021 – 2023',t:'Senior .NET Developer / DBA',c:['صندوق الإسكان الاجتماعي ودعم التمويل العقاري، الدقي','Social Housing & Mortgage Finance Fund, Dokki'],
+  l:[['قيادة تحليل وبناء بوابة خدمات المواطنين وربطها بالبنوك والبريد وبوابات الدفع.','Led analysis and build of the citizen portal and its bank, post and payment integrations.'],['High availability بـ Always On و Log Shipping و Replication، وخطط تعافي من الكوارث.','High availability with Always On, Log Shipping and Replication; disaster-recovery plans.']]},
+ {d:'2018 – 2020',t:'.NET Web Developer',c:['Info-Base، التجمع الخامس','Info-Base, 5th Settlement'],
+  l:[['بوابة هيئة الدواء المصرية لتسجيل مستحضرات التجميل مع OpenText.','Egyptian Drug Authority cosmetics registration portal with OpenText.'],['واجهات ASP.NET MVC و jQuery، وخدمات Web API، و T-SQL.','ASP.NET MVC and jQuery UIs, Web API services, T-SQL.']]},
+ {d:'2016 – 2018',t:'.NET Web Developer',c:['4S Technology، المهندسين','4S Technology, Mohandessin'],
+  l:[['نظام ERP على Oracle، ونظام مرتبات MAZARS، ونظام الحركات المالية لصندوق التمويل العقاري.','Oracle ERP, MAZARS payroll, and the Mortgage Finance Fund financial system.'],['تطبيقات تأمين سيارات ومتجر قطع غيار.','Car insurance and auto-parts e-commerce apps.']]},
+ {d:'2015 – 2016',t:'ERP Implementer',c:['4S Technology','4S Technology'],
+  l:[['تثبيت وتخصيص منتجات ERP للعملاء وتنسيق المتطلبات مع فريق التطوير.','Installed and customised ERP products and coordinated requirements with developers.']]},
+ {d:'2008 – 2012',t:'PHP Developer',c:['فريلانس وشركات سعودية','Freelance & Saudi companies'],
+  l:[['مواقع PHP/MySQL بـ CodeIgniter و Smarty، ودعم فني.','PHP/MySQL sites with CodeIgniter and Smarty, plus technical support.']]}
+];
+document.getElementById('timeList').innerHTML=time.map(r=>`<div class="r"><div class="d">${r.d}</div><div><h3 class="ltr" style="display:block">${r.t}</h3><div class="co">${T(...r.c)}</div><ul>${r.l.map(x=>`<li>${T(...x)}</li>`).join('')}</ul></div></div>`).join('');
+
+const skills=[
+ [['الباك إند','Back-end'],['C#','ASP.NET Core','ASP.NET MVC','Web Forms','Web API','Entity Framework','LINQ','ADO.NET','Java Spring','PowerBuilder','PHP']],
+ [['قواعد البيانات','Databases'],['SQL Server','Oracle','MySQL','PostgreSQL','DB2','T-SQL','SSIS','Always On','Log Shipping','Replication','Query tuning','DMVs']],
+ [['الفرونت إند','Front-end'],['Vue.js','Angular','JavaScript','jQuery','AJAX','Bootstrap','HTML5','CSS3']],
+ [['التكاملات والتقارير','Integrations & reporting'],['Payment gateways','Banking APIs','SMS gateways','OpenText','Crystal Reports','DevExpress','Telerik']],
+ [['الذكاء الاصطناعي','AI'],['Local LLM','RAG','Automation','OpenAI ChatGPT','Claude','Gemini','Whisper']],
+ [['أدوات','Tools'],['Visual Studio','SSMS','TFS','Visual SourceSafe','Python']]
+];
+document.getElementById('skillList').innerHTML=skills.map(([h,l])=>`<div><h3>${T(...h)}</h3><div class="chips">${l.map(c=>`<span>${c}</span>`).join('')}</div></div>`).join('');
+
+const root=document.documentElement,btn=document.getElementById('lang');
+const setLang=l=>{root.dataset.lang=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';btn.textContent=l==='ar'?'English':'العربية';try{localStorage.setItem('pf-lang',l)}catch(e){}};
+let saved='ar';try{saved=localStorage.getItem('pf-lang')||'ar'}catch(e){}
+setLang(saved);
+btn.addEventListener('click',()=>{setLang(root.dataset.lang==='ar'?'en':'ar');layoutMap();showTech(curTech)});
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const IO=(el,fn,th=.3)=>{if(!('IntersectionObserver' in window)){fn(true);return}new IntersectionObserver(es=>es.forEach(e=>fn(e.isIntersecting)),{threshold:th}).observe(el)};
+
+/* ---- animated counters ---- */
+document.querySelectorAll('.stats b[data-to]').forEach(b=>{
+  const to=+b.dataset.to,suf=b.dataset.suf||'';let done=false;
+  if(reduce)return;
+  b.textContent='0'+suf;
+  IO(b,v=>{if(!v||done)return;done=true;const t0=performance.now();
+    const f=t=>{const k=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-k,3);b.textContent=Math.round(to*e)+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+});
+const steps=document.getElementById('steps');IO(steps,v=>{if(v)steps.classList.add('seen')},.15);
+
+/* ---- projects: data from the cards ---- */
+const cards=[...document.querySelectorAll('#cards .proj')];
+const items=[...cards,...document.querySelectorAll('#ai .more article')].map((el,i)=>({el,isProj:i<cards.length,title:el.querySelector('h3').innerHTML,chips:[...el.querySelectorAll('.chips span,.flow span')].map(s=>s.textContent.trim())}));
+
+/* dialog */
+const pd=document.getElementById('pd'),pdBody=document.getElementById('pdBody');let cur=0;
+cards.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='more';b.innerHTML='<span lang="ar">التفاصيل ←</span><span lang="en">Details →</span>';b.onclick=()=>openProj(i);c.querySelector('.chips').after(b)});
+const openProj=i=>{cur=(i+cards.length)%cards.length;const c=cards[cur].cloneNode(true);c.querySelectorAll('img').forEach(m=>m.removeAttribute('loading'));pdBody.replaceChildren(c);if(!pd.open)pd.showModal()};
+pd.querySelector('.x').onclick=()=>pd.close();
+pd.addEventListener('click',e=>{if(e.target===pd)pd.close()});
+pd.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>openProj(cur+ +b.dataset.step));
+const openItem=it=>{if(it.isProj)openProj(cards.indexOf(it.el));else{document.getElementById('ai').scrollIntoView();}};
+
+/* map view */
+const map=document.getElementById('map'),mapPath=document.getElementById('mapPath');
+const bubs=cards.map((c,i)=>{
+  const pic=c.querySelector('.pic'),b=document.createElement('button');b.type='button';b.className='bub';
+  const cl=pic.classList.contains('shot')?'c shot':pic.classList.contains('ic')?'c ic':'c';
+  const img=pic.querySelector('img');
+  b.innerHTML=`<span class="${cl}">${img?`<img src="${img.getAttribute('src')}" alt="">`:pic.innerHTML}</span><span class="t">${c.querySelector('h3').innerHTML}</span>`;
+  b.onclick=()=>openProj(i);map.appendChild(b);return b});
+function layoutMap(){
+  if(map.hidden)return;
+  const W=map.clientWidth,cols=W>980?5:W>620?3:2,s=W>980?132:W>620?120:104,w=Math.min(170,W/cols-8),rowH=s+82;
+  const pts=[];
+  bubs.forEach((b,i)=>{const r=Math.floor(i/cols);let c=i%cols;if(r%2)c=cols-1-c;
+    const cx=(c+.5)*W/cols,cy=r*rowH+s/2+(c%2?28:0);
+    b.style.setProperty('--s',s+'px');b.style.setProperty('--w',w+'px');
+    b.style.transform=`translate(${cx-w/2}px,${cy-s/2}px)`;pts.push([cx,cy])});
+  map.style.height=(Math.ceil(bubs.length/cols)*rowH+28)+'px';
+  mapPath.setAttribute('d',pts.map((p,i)=>{if(!i)return`M${p[0]},${p[1]}`;const q=pts[i-1],mx=(q[0]+p[0])/2;return`C${mx},${q[1]} ${mx},${p[1]} ${p[0]},${p[1]}`}).join(' '));
+}
+addEventListener('resize',layoutMap);layoutMap();
+
+/* guide */
+const guide=document.getElementById('guide'),gText=guide.querySelector('p');let gi=0;
+const guideShow=()=>{bubs.forEach((b,i)=>b.classList.toggle('hot',i===gi));const t=cards[gi].querySelector('h3');
+  gText.innerHTML=T(`إيه رأيك تتفرج على <b>${t.querySelector('[lang=ar]').textContent}</b>؟`,`How about a look at <b>${t.querySelector('[lang=en]').textContent}</b>?`)};
+guide.querySelector('button').onclick=()=>openProj(gi);
+guideShow();let gTimer=null;
+IO(map,v=>{clearInterval(gTimer);if(v&&!reduce&&!map.hidden)gTimer=setInterval(()=>{if(pd.open)return;gi=(gi+1)%cards.length;guideShow()},4500)},.2);
+
+/* view toggle */
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
+  const m=b.dataset.v==='map';document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  map.hidden=guide.hidden=!m;document.getElementById('cards').hidden=m;if(m)layoutMap()});
+
+/* ---- tech globe ---- */
+const techs=[];items.forEach(it=>it.chips.forEach(c=>{if(!techs.includes(c))techs.push(c)}));
+const globe=document.getElementById('globe');
+const pts=techs.map((t,i)=>{const n=techs.length,y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),a=i*2.39996;
+  const b=document.createElement('button');b.type='button';b.textContent=t;globe.appendChild(b);
+  return{b,t,x:Math.cos(a)*r,y,z:Math.sin(a)*r}});
+let ax=-.25,ay=0,vy=reduce?0:.004,vx=0,dragging=false,moved=0,lx=0,ly=0,run=false,curTech='SQL Server';
+function draw(){
+  const W=globe.clientWidth,R=W/2-46,ca=Math.cos(ay),sa=Math.sin(ay),cx=Math.cos(ax),sx=Math.sin(ax);
+  pts.forEach(p=>{const x1=p.x*ca+p.z*sa,z1=-p.x*sa+p.z*ca,y2=p.y*cx-z1*sx,z2=p.y*sx+z1*cx,k=(z2+1)/2;
+    p.b.style.transform=`translate(${W/2+x1*R}px,${W/2+y2*R}px) translate(-50%,-50%) scale(${.68+k*.45})`;
+    p.b.style.opacity=.3+k*.7;p.b.style.zIndex=Math.round(k*100);p.b.tabIndex=k>.35?0:-1});
+}
+function tick(){if(!run)return;if(!dragging){ay+=vy;ax+=vx;vx*=.94;if(!reduce)vy+=(.004*Math.sign(vy||1)-vy)*.03}draw();requestAnimationFrame(tick)}
+IO(globe,v=>{if(v&&!run){run=true;requestAnimationFrame(tick)}else if(!v)run=false},.05);
+draw();
+globe.addEventListener('pointerdown',e=>{dragging=true;moved=0;lx=e.clientX;ly=e.clientY;globe.classList.add('drag')});
+addEventListener('pointermove',e=>{if(!dragging)return;const dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);
+  vy=dx*.006;vx=e.pointerType==='touch'?0:-dy*.006;ay+=vy;ax+=vx;if(!run)draw()});
+addEventListener('pointerup',()=>{if(!dragging)return;dragging=false;globe.classList.remove('drag')});
+addEventListener('pointercancel',()=>{dragging=false;globe.classList.remove('drag')});
+const tName=document.getElementById('tName'),tCount=document.getElementById('tCount'),tList=document.getElementById('tList');
+function showTech(t){curTech=t;pts.forEach(p=>p.b.classList.toggle('on',p.t===t));
+  const used=items.filter(it=>it.chips.includes(t));tName.textContent=t;
+  tCount.innerHTML=T(`استخدمتها في ${used.length} ${used.length===1?'مشروع':used.length===2?'مشروعين':'مشاريع'}`,`Used in ${used.length} project${used.length===1?'':'s'}`);
+  tList.replaceChildren(...used.map(it=>{const b=document.createElement('button');b.type='button';b.innerHTML=it.title;b.onclick=()=>openItem(it);return b}))}
+pts.forEach(p=>p.b.addEventListener('click',()=>{if(moved>8)return;showTech(p.t)}));
+showTech(curTech);
+}
+</script>
+</body>
+</html>
